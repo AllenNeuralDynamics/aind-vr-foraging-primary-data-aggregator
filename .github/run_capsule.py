@@ -299,7 +299,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--max-packaging-version",
-        default="0.23.0",
+        default="0.26.0",
         help="'Maximum packaging version' panel field.",
     )
     parser.add_argument(

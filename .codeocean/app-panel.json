@@ -45,7 +45,7 @@
 			"param_name": "max-packaging-version",
 			"type": "text",
 			"value_type": "string",
-			"default_value": "0.22.0"
+			"default_value": "0.26.0"
 		},
 		{
 			"id": "bLe4B04XhL6xfn8V",
