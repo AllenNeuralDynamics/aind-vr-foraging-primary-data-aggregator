@@ -42,15 +42,15 @@ wheels = [
 
 [[package]]
 name = "aind-behavior-vr-foraging"
-version = "1.5.0rc1"
+version = "1.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aind-behavior-services" },
     { name = "pydantic-settings" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e5/4a/d7292dcb4d25608e4986b34d2324d90c8166ce37568318ad8d11e6da16f2/aind_behavior_vr_foraging-1.5.0rc1.tar.gz", hash = "sha256:c86e471e811faf1b81c9ff259692e94f91ec7db6d2c9b70d7f0718c3b8c6290c", size = 25972, upload-time = "2026-12-24T10:07:49.236Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e0/a7/9f5707d0b87b855a980f88738d8502ccbb585c618d46788a7a8cca4396b8/aind_behavior_vr_foraging-1.5.0.tar.gz", hash = "sha256:02086a2b2670a08f8d487d6902623735d47b69f9be812102a894e6b58a9a82a6", size = 25975, upload-time = "2026-12-24T17:14:29.159Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/aa/fb/438f8112da2433c71a0bd21f57c2185c8bd104a67de33fb2cd86eed0fe7c/aind_behavior_vr_foraging-1.5.0rc1-py3-none-any.whl", hash = "sha256:78ab446223e7b9bd75bdbbb97e5a89519fde3a599307b5760f78db10fe05218a", size = 37603, upload-time = "2026-12-24T10:07:47.089Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/ab/e1493847dd26b77ccfa232b7a752e4bca42b4e30e450272bf47bb3c2a44e/aind_behavior_vr_foraging-1.5.0-py3-none-any.whl", hash = "sha256:854cc69ee1ef7c24bc46cbf5d21804724aee26d81858f9c03f78053cce5aa262", size = 37567, upload-time = "2026-12-24T17:14:27.552Z" },
 ]
 
 [package.optional-dependencies]
@@ -60,7 +60,7 @@ data = [
 
 [[package]]
 name = "aind-behavior-vr-foraging-packaging"
-version = "0.26.0rc1"
+version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aind-behavior-curriculum" },
@@ -76,9 +76,9 @@ dependencies = [
     { name = "pynwb" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/68/af1582d82854086cd99c7ea2b3d707072653be0c246c0de62e20ba5eacc3/aind_behavior_vr_foraging_packaging-0.26.0rc1.tar.gz", hash = "sha256:5278c638887ff7a13d81557c2838762aea7d09d7f32989b3ce9677e72809a3e6", size = 421007, upload-time = "2026-12-24T11:44:28.624Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/37/739f3f934bba2bcb4357606a19c74fa8a3d7b879a1efa0d7272f0037ce8d/aind_behavior_vr_foraging_packaging-0.26.0.tar.gz", hash = "sha256:2586c694972c4102e01b72bfc6a4a75c0438f5a7942e1a4538acbff66ba0d9b9", size = 421002, upload-time = "2026-12-24T17:32:30.459Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/6e/bc37964f79f58939f977041251f22510c27b9ab5ef1f7540dd5c4c484a8d/aind_behavior_vr_foraging_packaging-0.26.0rc1-py3-none-any.whl", hash = "sha256:8f13510b711447795d4a51871d067e117781dc987ddec46e4e609cbd4802a504", size = 74369, upload-time = "2026-12-24T11:44:27.569Z" },
+    { url = "https://files.pythonhosted.org/packages/38/63/19c3c848f8605a7f8c3748ceb871ef50aa108ca69cc16f00ebc32c6b66c8/aind_behavior_vr_foraging_packaging-0.26.0-py3-none-any.whl", hash = "sha256:07d81b713400457a0041dbb43e84d1a11adecaea2baa2e5acc3d78d4d65a5d10", size = 74331, upload-time = "2026-12-24T17:32:29.526Z" },
 ]
 
 [[package]]
@@ -159,7 +159,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "aind-behavior-vr-foraging-packaging", specifier = ">=0.26.0rc1,<0.27" },
+    { name = "aind-behavior-vr-foraging-packaging", specifier = ">=0.26.0,<0.27" },
     { name = "aind-data-access-api", specifier = ">=1.10.0" },
     { name = "aind-data-schema", specifier = ">=2.9.2" },
     { name = "aind-data-schema-models", specifier = ">=6.3.1" },
